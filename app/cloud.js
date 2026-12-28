@@ -1,5 +1,5 @@
 // Public configuration only. Never put service_role keys here.
-const SUPABASE_URL='', SUPABASE_KEY='';
+const SUPABASE_URL='https://cvcgptpdxmwvtylrjzcv.supabase.co', SUPABASE_KEY='sb_publishable_wQHQekGSbOC8Lp-mbzZeiw_z1Oz89TL';
 let client,user,revision=null,ready=false,timer,busy=false,dirty=false,installPrompt;
 const status=t=>$('cloudstatus').textContent=t;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('install').hidden=false});
